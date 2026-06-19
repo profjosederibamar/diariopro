@@ -1,0 +1,6 @@
+{
+  "name": "Diário Pro",
+  "description": "Diário de Classe e CRM completo para professores de Ensino Médio com planejador de aulas, diário de frequência, controle de alunos, notas bimestrais e relatórios de BI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
